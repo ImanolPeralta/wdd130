@@ -1,0 +1,32 @@
+table {
+    border: 2px solid gray;
+}
+
+thead th {
+    background-color: black;
+    color: white;
+    padding: 5px 20px 5px 20px;
+
+}
+
+tbody td {
+    text-align: center;
+    padding: 5px;
+    border: 1px solid gray;
+}
+
+.style {
+    background-color: lightgray;
+    text-align: center;
+}
+
+tfoot {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+tfoot td {
+    padding: 5px;
+    font-weight: bold;
+}
