@@ -437,9 +437,13 @@ button:hover {
     margin: 0;
 }
 
-.text h3 {
+.text h2 {
+    text-align: start;
+    font-family: var(--body-font);
+    background: none;
     font-size: 2rem;
     color: var(--primary-color);
+    padding: 0;
     padding-bottom: 10px;
 }
 
